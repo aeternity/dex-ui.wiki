@@ -8,4 +8,5 @@
 ## Adaptation for AE-DEX
 
 1. Select ExactIn or ExactOut (depends on which number the user entered and which number is calculated)
-1. Check if there is a pair that maps 
+1. Check if there is a pair that maps this exact trade
+1. Execute trade directly via `swapExactETHForTokens`, `swapExactTokensForETH` or `swapTokensForExactTokens`
