@@ -1,12 +1,5 @@
 # Swap
 
-## Interface
-
-1. Select ExactIn or ExactOut (do you want pay exactly X or receive exactly Y)
+1. Select ExactIn or ExactOut (depends on which number the user entered and which number is calculated)
 1. [Search all existing trade pairs for a path](https://github.com/Uniswap/interface/blob/878fc9cf4d7f9270d000d7277801ed955999509a/src/hooks/Trades.ts#L90) via the [sdk](https://github.com/Uniswap/v2-sdk/blob/main/src/entities/trade.ts#L228) with a maximum of 3 total trades
-1. 
-
-
-## SDK
-
-the [sdk](https://github.com/Uniswap/v2-sdk/blob/main/src/router.ts#L75) maps the trade request from the interface to actual contract calls in the [router](https://github.com/Uniswap/v2-periphery/blob/master/contracts/UniswapV2Router01.sol#L179)
+1. the [sdk](https://github.com/Uniswap/v2-sdk/blob/main/src/router.ts#L75) maps the trade request from the interface to actual contract calls in the [router](https://github.com/Uniswap/v2-periphery/blob/master/contracts/UniswapV2Router01.sol#L179)
