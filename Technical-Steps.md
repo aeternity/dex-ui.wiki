@@ -15,3 +15,6 @@ A very condensed example can be seen here: https://github.com/jklepatch/eatthebl
 
 # Add Liquidity
 
+1. Grant the router an allowance for the desired token amount(s)
+1. Call `addLiquidity` or `addLiquidityETH` with the according ratio defined by the pool
+1. Ratio can be obtained `getAmountsIn`
