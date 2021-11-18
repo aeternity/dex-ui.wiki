@@ -21,4 +21,4 @@ A very condensed example can be seen here: https://github.com/jklepatch/eatthebl
 
 # Remove Liquidity
 
-1. Call `removeLiquidity` or `removeLiquidityETH` with the according ratio defined by the pool
+1. Call `removeLiquidity` or `removeLiquidityETH`
