@@ -9,3 +9,5 @@ what should it contain:
     optional field for a description (from the backend) (Out of scope for the MVP)
 
 In order to avoid building a full ui we could also think about using grafana or something similar.
+
+Related to #308 and #341
